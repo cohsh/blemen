@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use Blemen in your research, please cite the version you used."
+type: software
+title: Blemen
+version: "0.1.0"
+authors:
+  - family-names: Ishii
+    given-names: Kohei
+    orcid: "https://orcid.org/0000-0002-6343-1647"
+license: GPL-3.0-or-later
