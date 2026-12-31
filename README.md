@@ -153,7 +153,7 @@ Blemen is an independently maintained open-source project. External contribution
 
 If you use Blemen in a paper, please cite the version you used. The BibTeX and CFF files give the author, title and version.
 
-> K. Ishii, *Blemen*, version 0.1.0 (computer software).
+> K. Ishii, *Blemen*, version 0.1.0, Zenodo, [doi:10.5281/zenodo.25817806](https://doi.org/10.5281/zenodo.25817806).
 
 For slides and posters, a short credit in the caption or acknowledgements is welcome.
 
